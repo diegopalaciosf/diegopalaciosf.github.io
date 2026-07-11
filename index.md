@@ -14,7 +14,7 @@ I am [Diego Palacios Farías](https://www.researchgate.net/profile/Diego-Palacio
 
 My research examines how adolescent peer relations shape prosociality, aggression, substance use, academic adjustment, and mental health. Across these topics, I use longitudinal social network analysis to study how relationships and behaviors co-evolve in classrooms and other social settings. I also serve as Secretary of the Chilean Society for Social Network Science [(CHISOCNET)](https://chisocnet.org).
 
-*Last updated: April 25, 2026*
+*Last updated: July 10, 2026*
 
 ## Current Focus
 
@@ -31,6 +31,8 @@ My research examines how adolescent peer relations shape prosociality, aggressio
 
 ## Recent Highlights
 
+- 2026 article in *Journal of Social and Personal Relationships* on adolescent romantic interests and peer networks, co-authored with Melissa González-Loyola and René Veenstra
+- Coverage in *Diario Mayor* on how peer relations shape early adolescent romantic interests
 - 2026 article in *Substance Abuse Treatment, Prevention, and Policy* on parents' perceptions of adolescent substance use prevention programs in Chile
 - 2026 award of FONDECYT Regular 1260528 as Co-Investigator, with Christian Berger as Principal Investigator
 - Editorial board member of *Merrill-Palmer Quarterly*

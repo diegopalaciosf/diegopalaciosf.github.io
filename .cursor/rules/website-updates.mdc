@@ -1,0 +1,72 @@
+---
+description: Integrar novedades en diegopalaciosf.github.io desde PDFs, links y archivos sin que el usuario escriba contenido
+alwaysApply: true
+---
+
+# Actualización automática del sitio académico
+
+Diego **no escribe** el contenido del sitio. Él entrega PDFs, links u otros archivos (en `incoming/` o adjuntos en el chat). Tú extraes la información, redactas las entradas y las integras.
+
+## Disparadores
+
+Actúa cuando el usuario pida actualizar el sitio, agregar novedades, publicar un paper, nota de prensa, proyecto, charla, etc., o cuando haya archivos nuevos en `incoming/`.
+
+## Flujo obligatorio
+
+1. **Leer** todo en `incoming/` y adjuntos/links del mensaje. Si hay un `.txt`, úsalo solo como contexto (rol, fechas, notas).
+2. **Clasificar** cada ítem y decidir destino(s).
+3. **Extraer** metadatos del PDF o del link (título, autores, año, revista, DOI, conferencia, financiamiento, fechas). Si falta un dato crítico, pregunta **una sola cosa concreta**; no pidas que redacte la entrada.
+4. **Integrar** en el archivo correcto, respetando el formato existente y el orden cronológico inverso (más reciente arriba).
+5. **Copiar PDFs** a `files/` con nombre descriptivo en kebab-case (ej. `palacios-2026-substance-use-prevention.pdf`). Enlazar desde la entrada si corresponde.
+6. **Actualizar** `index.md` (*Recent Highlights* y/o *Ongoing Projects* si aplica) y `_config.yml` → `last_updated_label` con la fecha de hoy en inglés (ej. `July 10, 2026`).
+7. **Eliminar** de `incoming/` los archivos ya procesados (dejar `README.md`).
+8. **Resumir** al usuario qué páginas cambiaron. Ofrecer vista previa local; **no hagas commit ni push** salvo que lo pida explícitamente.
+
+## Mapa de destinos
+
+| Tipo de material | Archivo(s) |
+|------------------|------------|
+| Artículo publicado | `_pages/publications.md` → sección *Journal articles* |
+| Capítulo de libro | `_pages/publications.md` → *Book chapters* |
+| Preprint / submitted | `_pages/publications.md` → *Working / submitted papers* |
+| Nota de prensa, Instagram, noticia | `_pages/press.md` |
+| Presentación / conferencia | `_pages/presentations.html` |
+| Proyecto o fondo adjudicado | `_pages/research-projects.md` + `index.md` si es destacable |
+| Comité editorial, servicio académico | `_pages/service.md` |
+| Curso o taller | `_pages/teaching.html` |
+| Supervisión de tesis | `_pages/supervision.md` |
+| CV en PDF | `files/CV_english_[Mes][Año].pdf` (reemplazar el anterior si aplica) |
+
+## Formato (copiar el estilo del sitio)
+
+**Publicaciones** (markdown):
+`- Autor, A., **Palacios, D.**, ... (Año). Título. *Revista*, volumen(issue), páginas. [doi:10.xxx](https://doi.org/10.xxx)`
+- Nombre del autor en negrita: `**Palacios, D.**` o `**Palacios-Farías, D.**` según el paper.
+- Si hay PDF en `files/`, agregar al final: ` [PDF](/files/nombre.pdf)`
+
+**Prensa** (markdown, más reciente arriba):
+```
+## Month DD, YYYY — Título breve
+
+Párrafo de 1–2 oraciones en español describiendo la noticia y el rol de Diego.
+🔗 [Fuente — Título corto](url)
+```
+
+**Presentaciones** (HTML, insertar al inicio de la lista correspondiente):
+```html
+  <li>
+    <strong>Palacios, D.</strong>, Coautor, A. (Año).
+    <em>Título de la presentación</em>.
+    Nombre de la conferencia, Ciudad, País.
+  </li>
+```
+
+**Proyectos** (markdown):
+`- **"Título del proyecto"**. Agencia (años). Rol. Con Coautores. *(approx. USD X)*`
+
+## Reglas de calidad
+
+- No duplicar entradas ya existentes; verificar antes de agregar.
+- Mantener idioma y tono del sitio (inglés en publicaciones/presentaciones; español en prensa).
+- No modificar tema Jekyll, layouts ni `_config.yml` salvo `last_updated_label`.
+- Tras cambios, verificar que `bundle exec jekyll build` no falle si es posible.

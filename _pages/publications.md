@@ -8,6 +8,8 @@ author: diego
 
 ## Journal articles
 
+- González-Loyola, M., **Palacios, D.**, & Veenstra, R. (2026). Who Fancies Whom? Investigating Adolescent Romantic Interests. *Journal of Social and Personal Relationships*. [doi:10.1177/02654075261460936](https://doi.org/10.1177/02654075261460936) [PDF](/files/gonzalez-loyola-palacios-veenstra-2026-who-fancies-whom-jspr.pdf)
+
 - Dinamarca-Aravena, K., Rocha-Jimenez, T., Silva-Gallardo, C. P., Palacios-Farías, D., & Castillo-Carniglia, A. (2026). Parents’ perceptions of substance use prevention programs for adolescents in private schools in Chile: a qualitative study. Substance Abuse Treatment, Prevention, and Policy, 21(1), 4. [doi:10.1186/s13011-025-00686-2](https://doi.org/10.1186/s13011-025-00686-2)
 
 - **Palacios, D.**, Román Mella, F., Beneventi Balocchi, F., & Castillo-Carniglia, Á. (2025). Friendship networks in the classroom: Is alcohol use important for choosing friends among adolescents? *Journal of Substance Use*, 1–8. [doi:10.1080/14659891.2025.2566635](https://doi.org/10.1080/14659891.2025.2566635)
@@ -70,8 +72,6 @@ author: diego
 - Wyman, I., Villalobos, C., & **Palacios, D.** (submitted). Direct Philanthropic Donations to Schools in the Chilean School System: A Social Network Analysis (2003–2023). Submitted to *Voluntas*.
 
 - **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román Mella, F. (submitted). Dyadic peer-perceived substance use but not self-reported substance use predicts popularity and friendship classroom networks. Submitted to *Merrill-Palmer Quarterly*.
-
-- Gonzalez, M., **Palacios, D.**, & Veenstra, R. (submitted). Who Fancies Whom? Investigating the Development of Adolescent Romantic Interests. Submitted to *Journal X*.
 
 - **Palacios, D.**, Berger, C., Chávez, D. V., Parate, N., Cuadros, O., & Jara, B. (submitted). Perception matters: Gender differences in the effect of peer status on well-being in early adolescents. Submitted to *Journal X*.
 

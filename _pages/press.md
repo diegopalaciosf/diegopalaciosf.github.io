@@ -6,6 +6,11 @@ author_profile: true
 author: diego
 ---
 
+## July 10, 2026 — ¿Quién le gusta a quién? Intereses románticos y redes de pares
+
+Una investigación internacional con participación del Dr. **Diego Palacios** mostró cómo las relaciones entre pares, la popularidad y la posición social influyen en los primeros intereses románticos durante la adolescencia. El estudio, liderado por Melissa González-Loyola (Universidad de Groningen) y publicado en *Journal of Social and Personal Relationships*, utilizó análisis de redes sociales y modelos exponenciales de grafos aleatorios (ERGM).  
+🔗 [Diario Mayor — ¿Quién le gusta a quién? Estudio sobre intereses románticos en la adolescencia](https://diariomayor.cl/ciencia-um/quien-le-gusta-a-quien-estudio-mostro-como-las-relaciones-entre-pares-influyen-en-los-primeros-intereses-romanticos/)
+
 ## December 05, 2025 — Doctorado en Políticas Públicas obtiene acreditación
 
 El Doctorado en Políticas Públicas de la Universidad Mayor logró **5 años de acreditación ante la Comisión Nacional de Acreditación (CNA)**, destacando la labor académica del programa y la participación del Dr. Diego Palacios en procesos de apoyo académico.  
