@@ -23,7 +23,7 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     </p>
     <div class="home-actions">
       <a class="home-btn home-btn--primary" href="/research-projects/">Explore my research</a>
-      <a class="home-btn home-btn--ghost" href="/files/CV_english_January2026.pdf">Download CV</a>
+      <a class="home-btn home-btn--ghost" href="/files/CV_english_September2026.pdf">Download CV</a>
     </div>
     <ul class="home-tags">
       <li>Peer networks</li>
