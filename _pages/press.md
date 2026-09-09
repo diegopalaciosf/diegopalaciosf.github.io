@@ -6,6 +6,11 @@ author_profile: true
 author: diego
 ---
 
+## July 14, 2026 — El entorno social y el primer “flechazo”
+
+*The Clinic* difundió una investigación internacional con participación del Dr. **Diego Palacios** (CISS, Universidad Mayor) sobre cómo las redes de pares, la popularidad y la posición social influyen en los primeros intereses románticos en la adolescencia. El estudio, liderado por Melissa González-Loyola y co-supervisado junto a René Veenstra, se publicó en *Journal of Social and Personal Relationships*.  
+🔗 [The Clinic — “El entorno social importa mucho”: por qué tu primer flechazo dependió de tus amigos](https://www.theclinic.cl/2026/07/14/el-entorno-social-importa-mucho-la-ciencia-explica-por-que-tu-primer-flechazo-dependio-de-tus-amigos/)
+
 ## July 10, 2026 — ¿Quién le gusta a quién? Intereses románticos y redes de pares
 
 Una investigación internacional con participación del Dr. **Diego Palacios** mostró cómo las relaciones entre pares, la popularidad y la posición social influyen en los primeros intereses románticos durante la adolescencia. El estudio, liderado por Melissa González-Loyola (Universidad de Groningen) y publicado en *Journal of Social and Personal Relationships*, utilizó análisis de redes sociales y modelos exponenciales de grafos aleatorios (ERGM).  

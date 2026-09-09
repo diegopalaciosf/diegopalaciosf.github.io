@@ -8,6 +8,8 @@ author: diego
 
 ## Journal articles
 
+- **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román, F. (2026). Who Is Seen as a Drinker or Smoker? Peer-Perceived and Self-Reported Substance Use in Adolescent Friendship and Popularity Networks. *Merrill-Palmer Quarterly, 71*(3), 327–359. [Article](https://digitalcommons.wayne.edu/mpq/vol71/iss3/4) [PDF](/files/palacios-2026-who-is-seen-as-drinker-or-smoker-mpq.pdf)
+
 - González-Loyola, M., **Palacios, D.**, & Veenstra, R. (2026). Who Fancies Whom? Investigating Adolescent Romantic Interests. *Journal of Social and Personal Relationships*. [doi:10.1177/02654075261460936](https://doi.org/10.1177/02654075261460936) [PDF](/files/gonzalez-loyola-palacios-veenstra-2026-who-fancies-whom-jspr.pdf)
 
 - Dinamarca-Aravena, K., Rocha-Jimenez, T., Silva-Gallardo, C. P., Palacios-Farías, D., & Castillo-Carniglia, A. (2026). Parents’ perceptions of substance use prevention programs for adolescents in private schools in Chile: a qualitative study. Substance Abuse Treatment, Prevention, and Policy, 21(1), 4. [doi:10.1186/s13011-025-00686-2](https://doi.org/10.1186/s13011-025-00686-2)
@@ -70,8 +72,6 @@ author: diego
 ## Working / submitted papers
 
 - Wyman, I., Villalobos, C., & **Palacios, D.** (submitted). Direct Philanthropic Donations to Schools in the Chilean School System: A Social Network Analysis (2003–2023). Submitted to *Voluntas*.
-
-- **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román Mella, F. (submitted). Dyadic peer-perceived substance use but not self-reported substance use predicts popularity and friendship classroom networks. Submitted to *Merrill-Palmer Quarterly*.
 
 - **Palacios, D.**, Berger, C., Chávez, D. V., Parate, N., Cuadros, O., & Jara, B. (submitted). Perception matters: Gender differences in the effect of peer status on well-being in early adolescents. Submitted to *Journal X*.
 

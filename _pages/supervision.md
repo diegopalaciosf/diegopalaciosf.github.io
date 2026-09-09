@@ -43,6 +43,9 @@ author: diego
 
 ## PhD Internships
 
+- **Virginia Barrero Toncel**, PhD in Psychology and Social Neurosciences, Sapienza Università di Roma, Italy.  
+  *Prosocial behavior in adolescents and young adults* (host supervisor; Aug–Oct 2026). Doctoral supervisor: Concetta Pastorelli.
+
 - **Matías Montero**, PhD in Education, University of Oxford, United Kingdom (2026)
 
 - **Silvia Caldaroni**, PhD in Psychology, La Sapienza University of Rome, Italy (2024)
@@ -52,6 +55,9 @@ author: diego
 - **Ricardo Sánchez**, Master’s in Medical Technology, Universidad Mayor, Chile (2026)
 
 ## Practicum
+
+- **Songyao Wang** (Supervisor with N. Miranda), Columbia University, M.P.H. (Epidemiology).  
+  *Organizational data harmonization in social movements (APEx)* (Universidad Mayor, Chile, 2026)
 
 - **Mahima Agrawal** (Supervisor with N. Miranda), Columbia University, M.P.H.  
   *Data cleaning for social movements and organizations dataset* (Universidad Mayor, Chile, 2025)

@@ -88,10 +88,12 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     <div>
       <p class="home-section__label" style="margin-top:0">Also recent</p>
       <p>
-        Coverage in <a href="https://diariomayor.cl/ciencia-um/quien-le-gusta-a-quien-estudio-mostro-como-las-relaciones-entre-pares-influyen-en-los-primeros-intereses-romanticos/">Diario Mayor</a>
+        Coverage in <a href="https://www.theclinic.cl/2026/07/14/el-entorno-social-importa-mucho-la-ciencia-explica-por-que-tu-primer-flechazo-dependio-de-tus-amigos/">The Clinic</a>
+        and <a href="https://diariomayor.cl/ciencia-um/quien-le-gusta-a-quien-estudio-mostro-como-las-relaciones-entre-pares-influyen-en-los-primeros-intereses-romanticos/">Diario Mayor</a>
         on peer relations and early romantic interests.
       </p>
       <p>
+        New first-author article in <em>Merrill-Palmer Quarterly</em> on peer-perceived substance use in friendship and popularity networks.
         <a href="/publications/">All publications →</a>
       </p>
     </div>
@@ -104,7 +106,11 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <ul class="home-timeline">
     <li>
       <time>Jul 2026</time>
-      <p>Published <em>Who Fancies Whom?</em> in <em>Journal of Social and Personal Relationships</em>; covered by Diario Mayor.</p>
+      <p>Published <em>Who Is Seen as a Drinker or Smoker?</em> in <em>Merrill-Palmer Quarterly</em> on peer-perceived vs self-reported substance use in adolescent networks.</p>
+    </li>
+    <li>
+      <time>Jul 2026</time>
+      <p>Published <em>Who Fancies Whom?</em> in <em>Journal of Social and Personal Relationships</em>; covered by <em>The Clinic</em> and Diario Mayor.</p>
     </li>
     <li>
       <time>2026</time>
@@ -112,11 +118,11 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     </li>
     <li>
       <time>2026</time>
-      <p>Co-Investigator on FONDECYT Regular 1260528 (psychological safety and school climate), with Christian Berger as PI.</p>
+      <p>Co-Investigator on FONDECYT Regular 1260528 on psychological safety and school climate (PI: Christian Berger; CLP 210,100,000).</p>
     </li>
     <li>
-      <time>2025</time>
-      <p>Editorial board member of <em>Merrill-Palmer Quarterly</em>.</p>
+      <time>2026</time>
+      <p>Hosted PhD internship (Virginia Barrero Toncel, Sapienza) and Columbia M.P.H. practicum (Songyao Wang, with N. Miranda).</p>
     </li>
   </ul>
   <p><a href="/press/">Press &amp; news →</a></p>
@@ -131,10 +137,13 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
       Fondo Puente Universidad Mayor (2026). Principal Investigator.
     </li>
     <li>
-      <strong>Philanthropy in the Chilean school system</strong> — FONDECYT Regular 1230358 (2023–2026). Co-Investigator.
+      <strong>Psychological safety, school violence, and a culture of care</strong> —
+      “El rol de la seguridad psicológica en las dinámicas de violencia y convivencia escolar”.
+      FONDECYT Regular 1260528 (2026–2029). Co-Investigator. PI: Christian Berger.
+      *(CLP 210,100,000)*.
     </li>
     <li>
-      <strong>Psychological safety and school violence</strong> — FONDECYT Regular 1260528 (2026–2029). Co-Investigator.
+      <strong>Philanthropy in the Chilean school system</strong> — FONDECYT Regular 1230358 (2023–2026). Co-Investigator.
     </li>
   </ul>
   <p><a href="/research-projects/">All projects →</a></p>
