@@ -18,24 +18,35 @@ Actúa cuando el usuario pida actualizar el sitio, agregar novedades, publicar u
 3. **Extraer** metadatos del PDF o del link (título, autores, año, revista, DOI, conferencia, financiamiento, fechas). Si falta un dato crítico, pregunta **una sola cosa concreta**; no pidas que redacte la entrada.
 4. **Integrar** en el archivo correcto, respetando el formato existente y el orden cronológico inverso (más reciente arriba).
 5. **Copiar PDFs** a `files/` con nombre descriptivo en kebab-case (ej. `palacios-2026-substance-use-prevention.pdf`). Enlazar desde la entrada si corresponde.
-6. **Actualizar** `index.md` (*Recent Highlights* y/o *Ongoing Projects* si aplica) y `_config.yml` → `last_updated_label` con la fecha de hoy en inglés (ej. `July 10, 2026`).
-7. **Eliminar** de `incoming/` los archivos ya procesados (dejar `README.md`).
-8. **Resumir** al usuario qué páginas cambiaron. Ofrecer vista previa local; **no hagas commit ni push** salvo que lo pida explícitamente.
+6. **Actualizar el CV web** (`_pages/cv.md`) en la misma pasada (ver sección *CV sync* abajo). Si el usuario entrega un **CV en PDF nuevo**, reemplazar el PDF en `files/` y actualizar el link de descarga.
+7. **Actualizar** `index.md` (*Recent highlights*, *Featured output*, *Ongoing projects* si aplica) y `_config.yml` → `last_updated_label` con la fecha de hoy en inglés (ej. `September 8, 2026`).
+8. **Eliminar** de `incoming/` los archivos ya procesados (dejar `README.md`).
+9. **Resumir** al usuario qué páginas cambiaron (incluir siempre si el CV se tocó). Ofrecer vista previa local; **no hagas commit ni push** salvo que lo pida explícitamente.
 
 ## Mapa de destinos
 
-| Tipo de material | Archivo(s) |
-|------------------|------------|
-| Artículo publicado | `_pages/publications.md` → sección *Journal articles* |
-| Capítulo de libro | `_pages/publications.md` → *Book chapters* |
-| Preprint / submitted | `_pages/publications.md` → *Working / submitted papers* |
-| Nota de prensa, Instagram, noticia | `_pages/press.md` |
-| Presentación / conferencia | `_pages/presentations.html` |
-| Proyecto o fondo adjudicado | `_pages/research-projects.md` + `index.md` si es destacable |
-| Comité editorial, servicio académico | `_pages/service.md` |
-| Curso o taller | `_pages/teaching.html` |
-| Supervisión de tesis | `_pages/supervision.md` |
-| CV en PDF | `files/CV_english_[Mes][Año].pdf` (reemplazar el anterior si aplica) |
+| Tipo de material | Archivo(s) | También CV (`_pages/cv.md`) |
+|---|---|---|
+| Artículo publicado | `_pages/publications.md` → *Journal articles* | *Selected publications* (arriba; mantener ~5 recientes) |
+| Capítulo de libro | `_pages/publications.md` → *Book chapters* | Solo si es destacable |
+| Preprint / submitted | `_pages/publications.md` → *Working / submitted papers* | No (salvo que pida) |
+| Nota de prensa, Instagram, noticia | `_pages/press.md` | No; sí `index.md` highlights si es relevante |
+| Presentación / conferencia | `_pages/presentations.html` | No (la sección CV enlaza a Presentations) |
+| Proyecto o fondo adjudicado | `_pages/research-projects.md` + `index.md` | *Selected grants & projects* |
+| Comité editorial, servicio académico | `_pages/service.md` | *Editorial & service (selected)* |
+| Curso o taller | `_pages/teaching.html` | *Teaching (selected)* |
+| Supervisión de tesis | `_pages/supervision.md` | Solo si pide o es hito mayor |
+| CV en PDF | `files/CV_english_[Mes][Año].pdf` | Actualizar link *Download full CV*; borrar PDF anterior si aplica |
+
+## CV sync (obligatorio en cada actualización de contenido)
+
+Cuando agregues una novedad a Publications / Projects / Teaching / Service:
+
+1. Abre `_pages/cv.md` y actualiza la sección *Selected* correspondiente.
+2. Inserta lo nuevo **arriba** de la lista selected; si hay más de ~5 ítems en publications selected, quita el más antiguo de esa lista corta (la lista completa sigue en `/publications/`).
+3. Si cambia el rol CHISOCNET, afiliaciones o cargo, actualiza *Professional Experience* / *Other Affiliations*.
+4. Si el usuario adjunta un PDF de CV nuevo: cópialo a `files/CV_english_[Month][Year].pdf`, actualiza el link al final de `cv.md` y el botón *Download CV* en `index.md`, y elimina el PDF de CV anterior en `files/` si ya no se enlaza.
+5. **No inventes** entradas de CV; solo refleja lo integrado en el sitio.
 
 ## Formato (copiar el estilo del sitio)
 
@@ -67,6 +78,6 @@ Párrafo de 1–2 oraciones en español describiendo la noticia y el rol de Dieg
 ## Reglas de calidad
 
 - No duplicar entradas ya existentes; verificar antes de agregar.
-- Mantener idioma y tono del sitio (inglés en publicaciones/presentaciones; español en prensa).
-- No modificar tema Jekyll, layouts ni `_config.yml` salvo `last_updated_label`.
+- Mantener idioma y tono del sitio (inglés en publicaciones/presentaciones/CV; español en prensa).
+- No modificar tema Jekyll ni layouts salvo CSS en `assets/css/custom.css` / `head/custom.html`, y `last_updated_label` en `_config.yml`.
 - Tras cambios, verificar que `bundle exec jekyll build` no falle si es posible.

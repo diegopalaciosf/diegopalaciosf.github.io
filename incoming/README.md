@@ -26,4 +26,4 @@ Arrastra aquí PDFs, links o notas breves. **No necesitas escribir el contenido 
 
 Puedes agregar un `.txt` con contexto opcional (tu rol: PI, co-PI, ponente, etc.).
 
-Tras integrar cada novedad, el agente mueve los PDFs a `files/` y limpia esta carpeta.
+Tras integrar cada novedad, el agente también actualiza `_pages/cv.md` (secciones *Selected*) y, si entregas un PDF de CV nuevo, reemplaza el archivo en `files/`.
