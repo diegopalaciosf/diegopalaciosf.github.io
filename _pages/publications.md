@@ -8,7 +8,7 @@ author: diego
 
 ## Journal articles
 
-- **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román, F. (2026). Who Is Seen as a Drinker or Smoker? Peer-Perceived and Self-Reported Substance Use in Adolescent Friendship and Popularity Networks. *Merrill-Palmer Quarterly, 71*(3), 327–359. [Article](https://digitalcommons.wayne.edu/mpq/vol71/iss3/4) [PDF](/files/palacios-2026-who-is-seen-as-drinker-or-smoker-mpq.pdf)
+- **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román, F. (2026). Who Is Seen as a Drinker or Smoker? Peer-Perceived and Self-Reported Substance Use in Adolescent Friendship and Popularity Networks. *Merrill-Palmer Quarterly, 71*(3), 327–359. [doi:10.1353/mpq.0.a992380](https://doi.org/10.1353/mpq.0.a992380) [PDF](/files/palacios-2026-who-is-seen-as-drinker-or-smoker-mpq.pdf)
 
 - González-Loyola, M., **Palacios, D.**, & Veenstra, R. (2026). Who Fancies Whom? Investigating Adolescent Romantic Interests. *Journal of Social and Personal Relationships*. [doi:10.1177/02654075261460936](https://doi.org/10.1177/02654075261460936) [PDF](/files/gonzalez-loyola-palacios-veenstra-2026-who-fancies-whom-jspr.pdf)
 

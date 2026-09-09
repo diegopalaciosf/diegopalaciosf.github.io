@@ -45,7 +45,7 @@ Cuando agregues una novedad a Publications / Projects / Teaching / Service:
 1. Abre `_pages/cv.md` y actualiza la sección *Selected* correspondiente.
 2. Inserta lo nuevo **arriba** de la lista selected; si hay más de ~5 ítems en publications selected, quita el más antiguo de esa lista corta (la lista completa sigue en `/publications/`).
 3. Si cambia el rol CHISOCNET, afiliaciones o cargo, actualiza *Professional Experience* / *Other Affiliations*.
-4. Si el usuario adjunta un PDF de CV nuevo **o** hay novedades de publicaciones/proyectos/supervisión: regenerar o reemplazar `files/CV_english_[Month][Year].pdf` (mes/año actuales). Preferir regenerar con `python3 scripts/generate_cv_pdf.py` para que el PDF coincida con el sitio. Actualizar links en `cv.md` e `index.md` (deben ser **el mismo archivo**). Eliminar el PDF de CV anterior. **No incluir** working/submitted papers en el PDF ni en `publications.md`.
+4. Si el usuario adjunta un PDF de CV nuevo **o** hay novedades de publicaciones/proyectos/supervisión: actualizar `cv/CV_english.tex` (fuente LaTeX) y compilar con `bash scripts/compile_cv.sh` → `files/CV_english_[Month][Year].pdf` (mes/año actuales). Incluir **todos los DOI disponibles** en publicaciones. Actualizar links en `cv.md` e `index.md` (mismo archivo). Eliminar PDF de CV anterior. **No incluir** working/submitted papers.
 5. **No inventes** entradas de CV; solo refleja lo integrado en el sitio.
 
 ## Formato (copiar el estilo del sitio)
