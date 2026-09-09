@@ -68,10 +68,3 @@ author: diego
 
 - Marinovic, A., Luengo-Kanacri, B. P., & **Palacios, D.** (2021). Promoviendo la participación prosocial y ciudadana en redes personales en el contexto de intervenciones escolares en Chile (pp. 535–568). In C. Villalobos, M. J. Morel & E. Treviño (Eds.), *Ciudadanía. Educación y Juventudes*. Santiago, Chile: Ediciones UC. ISBN: 978-956-14-2882-9.
 
-
-## Working / submitted papers
-
-- Wyman, I., Villalobos, C., & **Palacios, D.** (submitted). Direct Philanthropic Donations to Schools in the Chilean School System: A Social Network Analysis (2003–2023). Submitted to *Voluntas*.
-
-- **Palacios, D.**, Berger, C., Chávez, D. V., Parate, N., Cuadros, O., & Jara, B. (submitted). Perception matters: Gender differences in the effect of peer status on well-being in early adolescents. Submitted to *Journal X*.
-

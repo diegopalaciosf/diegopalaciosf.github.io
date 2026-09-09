@@ -36,7 +36,7 @@ Actúa cuando el usuario pida actualizar el sitio, agregar novedades, publicar u
 | Comité editorial, servicio académico | `_pages/service.md` | *Editorial & service (selected)* |
 | Curso o taller | `_pages/teaching.html` | *Teaching (selected)* |
 | Supervisión de tesis | `_pages/supervision.md` | Solo si pide o es hito mayor |
-| CV en PDF | `files/CV_english_[Mes][Año].pdf` | Actualizar link *Download full CV*; borrar PDF anterior si aplica |
+| CV en PDF | `files/CV_english_[Mes][Año].pdf` (mes/año **actuales** al momento de actualizar, ej. `CV_english_September2026.pdf`; reemplazar el anterior y actualizar links en `cv.md` e `index.md`) | Actualizar link *Download full CV*; borrar PDF anterior si aplica |
 
 ## CV sync (obligatorio en cada actualización de contenido)
 
@@ -45,7 +45,7 @@ Cuando agregues una novedad a Publications / Projects / Teaching / Service:
 1. Abre `_pages/cv.md` y actualiza la sección *Selected* correspondiente.
 2. Inserta lo nuevo **arriba** de la lista selected; si hay más de ~5 ítems en publications selected, quita el más antiguo de esa lista corta (la lista completa sigue en `/publications/`).
 3. Si cambia el rol CHISOCNET, afiliaciones o cargo, actualiza *Professional Experience* / *Other Affiliations*.
-4. Si el usuario adjunta un PDF de CV nuevo: cópialo a `files/CV_english_[Month][Year].pdf`, actualiza el link al final de `cv.md` y el botón *Download CV* en `index.md`, y elimina el PDF de CV anterior en `files/` si ya no se enlaza.
+4. Si el usuario adjunta un PDF de CV nuevo **o** hay novedades de publicaciones/proyectos/supervisión: regenerar o reemplazar `files/CV_english_[Month][Year].pdf` (mes/año actuales). Preferir regenerar con `python3 scripts/generate_cv_pdf.py` para que el PDF coincida con el sitio. Actualizar links en `cv.md` e `index.md` (deben ser **el mismo archivo**). Eliminar el PDF de CV anterior. **No incluir** working/submitted papers en el PDF ni en `publications.md`.
 5. **No inventes** entradas de CV; solo refleja lo integrado en el sitio.
 
 ## Formato (copiar el estilo del sitio)
