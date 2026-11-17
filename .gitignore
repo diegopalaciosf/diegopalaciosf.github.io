@@ -9,4 +9,5 @@ cv/*.fdb_latexmk
 cv/*.out
 cv/*.synctex.gz
 cv/CV_english.pdf
+cv/CV_spanish.pdf
 

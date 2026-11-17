@@ -36,6 +36,7 @@ Member of the Editorial Board of the following journals:
 - **European Research Council (ERC)**, Starting Grant (2024)
 - **ANID (Chile)**, FONDECYT Iniciación (2019, 2020, 2024)
 
-## Academic Board
+## Academic Board / Claustro
 
-- Former Member of the Academic Board of the PhD in Public Policy, Universidad Mayor (2024-2025)
+- Member of the Academic Claustro of the PhD in Public Policy, Universidad Mayor (current)
+- Former Member of the Academic Board (Comité Académico) of the PhD in Public Policy, Universidad Mayor (2024–2025)

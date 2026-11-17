@@ -23,7 +23,7 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     </p>
     <div class="home-actions">
       <a class="home-btn home-btn--primary" href="/research-projects/">Explore my research</a>
-      <a class="home-btn home-btn--ghost" href="/files/CV_english_September2026.pdf">Download CV</a>
+      <a class="home-btn home-btn--ghost" href="/files/CV_english_November2026.pdf">Download CV</a>
     </div>
     <ul class="home-tags">
       <li>Peer networks</li>
@@ -105,6 +105,10 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <h2>Recent highlights</h2>
   <ul class="home-timeline">
     <li>
+      <time>Oct 2026</time>
+      <p>Two presentations at CIIE 2026: paper on adolescent status in extracurricular groups (with Montero &amp; Berger) and symposium talk on peer support networks and educational inclusion.</p>
+    </li>
+    <li>
       <time>Jul 2026</time>
       <p>Published <em>Who Is Seen as a Drinker or Smoker?</em> in <em>Merrill-Palmer Quarterly</em> on peer-perceived vs self-reported substance use in adolescent networks.</p>
     </li>
@@ -163,6 +167,6 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <a href="https://www.linkedin.com/in/diego-palacios-29a91035/">LinkedIn</a>
 </section>
 
-<p class="home-updated">Last updated: September 8, 2026</p>
+<p class="home-updated">Last updated: November 17, 2026</p>
 
 </div>

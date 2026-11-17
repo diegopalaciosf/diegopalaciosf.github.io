@@ -93,4 +93,4 @@ See selected international presentations: [Presentations]({{ base_path }}/presen
 
 ## Download full CV
 
-[Download full CV (PDF)]({{ base_path }}/files/CV_english_September2026.pdf)
+[Download full CV (PDF)]({{ base_path }}/files/CV_english_November2026.pdf)
