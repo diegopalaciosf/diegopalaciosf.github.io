@@ -58,6 +58,12 @@ author: diego
 
 - Berger, C., & **Palacios, D.** (2014). Associations between prosocial behavior, Machiavellianism, and social status: Effects of peer norms and classroom social contexts. *Journal of Latino-Latin American Studies, 6*(1), 19–30. [doi:10.18085/llas.6.1.h0728270l7533862](https://doi.org/10.18085/llas.6.1.h0728270l7533862)
 
+## Forthcoming
+
+- **Palacios, D.**, Luengo-Aravena, D., Berger, C., & Luengo-Kanacri, P. (forthcoming). Academic Engagement in Friendship and Study Networks: Selection, Influence, and Classroom Context. *Merrill-Palmer Quarterly*. Special issue: *Friendships and Academic Achievement*.
+
+- Villalobos, C., **Palacios, D.**, & Wyman, I. (forthcoming). Who Gives to Whom? Philanthropic Donations in the Chilean School System. *VOLUNTAS*.
+
 ## Book chapters
 
 - Chávez, D., **Palacios, D.**, Luengo-Kanacri, B. P., & Berger, C. (2023). ¿Están segregados los estudiantes inmigrantes? Aplicaciones de amistad e integración de estudiantes inmigrantes en Chile (pp. 375–392). In A. Espinosa-Rada & F. Ortiz (Eds.), *Redes Sociales: teoría, métodos y aplicaciones en América Latina*. Madrid: Centro de Investigaciones Sociológicas (CIS). ISBN: 978-84-7476-906-7.

@@ -6,6 +6,14 @@ author_profile: true
 author: diego
 ---
 
+## December 16, 2026 — Artículo aceptado en el número especial de *Merrill-Palmer Quarterly*
+
+*Merrill-Palmer Quarterly* aceptó el artículo *Academic Engagement in Friendship and Study Networks: Selection, Influence, and Classroom Context*, de **Diego Palacios**, Daniela Luengo-Aravena, Christian Berger y Paula Luengo-Kanacri, como parte del número especial *Friendships and Academic Achievement*.
+
+## December 16, 2026 — Artículo aceptado en *VOLUNTAS*
+
+*VOLUNTAS* aceptó el artículo *Who Gives to Whom? Philanthropic Donations in the Chilean School System*, de Cristóbal Villalobos, **Diego Palacios** e Ignacio Wyman.
+
 ## July 14, 2026 — El entorno social y el primer “flechazo”
 
 *The Clinic* difundió una investigación internacional con participación del Dr. **Diego Palacios** (CISS, Universidad Mayor) sobre cómo las redes de pares, la popularidad y la posición social influyen en los primeros intereses románticos en la adolescencia. El estudio, liderado por Melissa González-Loyola y co-supervisado junto a René Veenstra, se publicó en *Journal of Social and Personal Relationships*.  

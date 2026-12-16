@@ -23,7 +23,7 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     </p>
     <div class="home-actions">
       <a class="home-btn home-btn--primary" href="/research-projects/">Explore my research</a>
-      <a class="home-btn home-btn--ghost" href="/files/CV_english_November2026.pdf">Download CV</a>
+      <a class="home-btn home-btn--ghost" href="/files/CV_english_December2026.pdf">Download CV</a>
     </div>
     <ul class="home-tags">
       <li>Peer networks</li>
@@ -96,6 +96,10 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
         New first-author article in <em>Merrill-Palmer Quarterly</em> on peer-perceived substance use in friendship and popularity networks.
         <a href="/publications/">All publications →</a>
       </p>
+      <p>
+        Forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em>, and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Villalobos and Wyman).
+        <a href="/press/">News →</a>
+      </p>
     </div>
   </div>
 </section>
@@ -104,6 +108,10 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <p class="home-section__label">Latest</p>
   <h2>Recent highlights</h2>
   <ul class="home-timeline">
+    <li>
+      <time>Dec 2026</time>
+      <p>Two papers accepted and forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em> (with Luengo-Aravena, Berger, and Luengo-Kanacri), and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Villalobos and Wyman).</p>
+    </li>
     <li>
       <time>Oct 2026</time>
       <p>Two presentations at CIIE 2026: paper on adolescent status in extracurricular groups (with Montero &amp; Berger) and symposium talk on peer support networks and educational inclusion.</p>
