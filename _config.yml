@@ -4,7 +4,10 @@ url: "https://diegopalaciosf.github.io"
 baseurl: ""
 last_updated_label: "December 16, 2026"
 
-remote_theme: "academicpages/academicpages.github.io@master"
+# Pinned: theme master after Oct 2026 uses Dart Sass (math.div), which the
+# legacy GitHub Pages builder cannot compile, so the site stayed on the
+# September build. This is the theme commit that last published successfully.
+remote_theme: "academicpages/academicpages.github.io@ea56e24e8aadfdd06f2b42611be9f663290166fa"
 
 plugins:
   - jekyll-include-cache
