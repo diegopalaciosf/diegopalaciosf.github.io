@@ -175,6 +175,6 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <a href="https://www.linkedin.com/in/diego-palacios-29a91035/">LinkedIn</a>
 </section>
 
-<p class="home-updated">Last updated: November 17, 2026</p>
+<p class="home-updated">Last updated: December 16, 2026</p>
 
 </div>
