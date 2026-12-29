@@ -58,7 +58,7 @@ author: diego
 
 - Berger, C., & **Palacios, D.** (2014). Associations between prosocial behavior, Machiavellianism, and social status: Effects of peer norms and classroom social contexts. *Journal of Latino-Latin American Studies, 6*(1), 19–30. [doi:10.18085/llas.6.1.h0728270l7533862](https://doi.org/10.18085/llas.6.1.h0728270l7533862) PDF*
 
-\* PDF is not publicly available.
+\* PDF is not publicly available. Restricted PDFs can be requested at [diego.palacios@umayor.cl](mailto:diego.palacios@umayor.cl).
 
 ## Forthcoming
 
