@@ -12,7 +12,7 @@ author: diego
 
 ## December 16, 2026 — Artículo aceptado en *VOLUNTAS*
 
-*VOLUNTAS* aceptó el artículo *Who Gives to Whom? Philanthropic Donations in the Chilean School System*, de Cristóbal Villalobos, **Diego Palacios** e Ignacio Wyman.
+*VOLUNTAS* aceptó el artículo *Who Gives to Whom? Philanthropic Donations in the Chilean School System*, de Ignacio Wyman, Cristóbal Villalobos y **Diego Palacios**.
 
 ## July 14, 2026 — El entorno social y el primer “flechazo”
 

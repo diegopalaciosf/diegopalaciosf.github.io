@@ -97,7 +97,7 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
         <a href="/publications/">All publications →</a>
       </p>
       <p>
-        Forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em>, and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Villalobos and Wyman).
+        Forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em>, and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Wyman and Villalobos).
         <a href="/press/">News →</a>
       </p>
     </div>
@@ -110,7 +110,7 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <ul class="home-timeline">
     <li>
       <time>Dec 2026</time>
-      <p>Two papers accepted and forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em> (with Luengo-Aravena, Berger, and Luengo-Kanacri), and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Villalobos and Wyman).</p>
+      <p>Two papers accepted and forthcoming: <em>Academic Engagement in Friendship and Study Networks</em> in the <em>Merrill-Palmer Quarterly</em> special issue <em>Friendships and Academic Achievement</em> (with Luengo-Aravena, Berger, and Luengo-Kanacri), and <em>Who Gives to Whom?</em> in <em>VOLUNTAS</em> (with Wyman and Villalobos).</p>
     </li>
     <li>
       <time>Oct 2026</time>
@@ -175,6 +175,6 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
   <a href="https://www.linkedin.com/in/diego-palacios-29a91035/">LinkedIn</a>
 </section>
 
-<p class="home-updated">Last updated: December 16, 2026</p>
+<p class="home-updated">Last updated: December 29, 2026</p>
 
 </div>
