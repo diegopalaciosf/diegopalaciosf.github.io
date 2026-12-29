@@ -44,7 +44,7 @@ redirect_from:
 - Wyman, I., Villalobos, C., & **Palacios, D.** (forthcoming). Who Gives to Whom? Philanthropic Donations in the Chilean School System. *VOLUNTAS*.
 - **Palacios, D.**, Chávez, D. V., Espinoza, A. K., Gonzalez, M., Veenstra, R., Laninga-Wijnen, L., & Román, F. (2026). Who Is Seen as a Drinker or Smoker? Peer-Perceived and Self-Reported Substance Use in Adolescent Friendship and Popularity Networks. *Merrill-Palmer Quarterly, 71*(3), 327–359. [doi:10.1353/mpq.0.a992380](https://doi.org/10.1353/mpq.0.a992380)
 - González-Loyola, M., **Palacios, D.**, & Veenstra, R. (2026). Who Fancies Whom? Investigating Adolescent Romantic Interests. *Journal of Social and Personal Relationships*. [doi:10.1177/02654075261460936](https://doi.org/10.1177/02654075261460936)
-- Dinamarca-Aravena, K., Rocha-Jimenez, T., Silva-Gallardo, C. P., Palacios-Farías, D., & Castillo-Carniglia, A. (2026). Parents’ perceptions of substance use prevention programs for adolescents in private schools in Chile: a qualitative study. *Substance Abuse Treatment, Prevention, and Policy, 21*(1), 4.
+- Dinamarca-Aravena, K., Rocha-Jimenez, T., Silva-Gallardo, C. P., **Palacios-Farías, D.**, & Castillo-Carniglia, A. (2026). Parents’ perceptions of substance use prevention programs for adolescents in private schools in Chile: a qualitative study. *Substance Abuse Treatment, Prevention, and Policy, 21*(1), 4.
 
 Full list: [Publications]({{ base_path }}/publications/)
 
