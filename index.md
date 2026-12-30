@@ -32,12 +32,25 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
       <li>SAOM &amp; ERGM</li>
     </ul>
   </div>
-  <div class="home-portrait-wrap">
-    <img class="home-portrait" src="/images/Diego_Palacios_alt.jpg" alt="Diego Palacios Farías" />
-    <div class="home-portrait-card">
-      <strong>Diego Palacios Farías</strong>
-      Associate Professor · CISS, Universidad Mayor<br />
-      Secretary, CHISOCNET
+  <div class="home-hero-aside">
+    <div class="home-portrait-wrap">
+      <img class="home-portrait" src="/images/Diego_Palacios_alt.jpg" alt="Diego Palacios Farías" />
+      <div class="home-portrait-card">
+        <strong>Diego Palacios Farías</strong>
+        Associate Professor · CISS, Universidad Mayor<br />
+        Secretary, CHISOCNET
+      </div>
+    </div>
+    <div class="home-affiliations" aria-label="Affiliations">
+      <a class="home-affiliation" href="https://ciss.umayor.cl/" title="Society and Health Research Center (CISS)">
+        <img src="/images/logos/affiliations/ciss.png" alt="CISS" />
+      </a>
+      <a class="home-affiliation home-affiliation--umayor" href="https://www.umayor.cl/" title="Universidad Mayor">
+        <img src="/images/logos/affiliations/universidad-mayor-dark.png" alt="Universidad Mayor" />
+      </a>
+      <a class="home-affiliation home-affiliation--chisocnet" href="https://www.chisocnet.org/" title="CHISOCNET">
+        <img src="/images/logos/affiliations/chisocnet.png" alt="CHISOCNET" />
+      </a>
     </div>
   </div>
 </section>
@@ -168,13 +181,38 @@ excerpt: "Associate Professor at Universidad Mayor studying adolescent peer netw
     Happy to connect about research collaboration, graduate supervision, and applications of
     social network analysis in the social sciences.
   </p>
-  <a href="mailto:diego.palacios@umayor.cl">Email</a>
-  <a href="https://scholar.google.com/citations?user=0rPpfrsAAAAJ&amp;hl=en">Google Scholar</a>
-  <a href="https://orcid.org/0000-0001-6840-0068">ORCID</a>
-  <a href="https://www.researchgate.net/profile/Diego-Palacios-13">ResearchGate</a>
-  <a href="https://www.linkedin.com/in/diego-palacios-29a91035/">LinkedIn</a>
+  <div class="home-social">
+    <a href="mailto:diego.palacios@umayor.cl" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>
+      <span>Email</span>
+    </a>
+    <a href="https://twitter.com/diegopalacios__" aria-label="Twitter / X" title="Twitter / X">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.59l-5.16-6.74L5.2 22H1.94l8.03-9.17L1.5 2h6.75l4.66 6.17L18.244 2zm-1.16 18h1.82L7.01 3.94H5.06L17.084 20z"/></svg>
+      <span>Twitter/X</span>
+    </a>
+    <a href="https://www.linkedin.com/in/diego-palacios-29a91035/" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+      <span>LinkedIn</span>
+    </a>
+    <a href="https://github.com/diegopalaciosf" aria-label="GitHub" title="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+      <span>GitHub</span>
+    </a>
+    <a href="https://scholar.google.com/citations?user=0rPpfrsAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 13.18L5.24 12.5 12 8.82l6.76 3.68L12 16.18zM5 13.18V17c0 1.66 3.13 3 7 3s7-1.34 7-3v-3.82l-7 3.82-7-3.82z"/></svg>
+      <span>Google Scholar</span>
+    </a>
+    <a href="https://orcid.org/0000-0001-6840-0068" aria-label="ORCID" title="ORCID">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-3.1 5.05a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1zM8.2 16.7V9.55h1.7V16.7H8.2zm3.35 0V9.55h3.05c2.55 0 3.95 1.5 3.95 3.55 0 2.12-1.5 3.6-4.05 3.6h-2.95zm1.7-1.45h1.2c1.55 0 2.4-.85 2.4-2.15 0-1.25-.8-2.1-2.38-2.1h-1.22v4.25z"/></svg>
+      <span>ORCID</span>
+    </a>
+    <a href="https://www.researchgate.net/profile/Diego-Palacios-13" aria-label="ResearchGate" title="ResearchGate">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.59 15.55c-.4.9-1.16 1.7-2.55 1.7-1.7 0-2.7-1.2-2.7-3.05v-.2h5.5c.05-.3.07-.62.07-.95 0-2.55-1.5-4.2-3.85-4.2-2.4 0-4.05 1.75-4.05 4.3 0 2.6 1.7 4.35 4.2 4.35 1.85 0 3.2-.85 3.85-2.2l-1.47-.75zM16.05 10.4c1.15 0 1.85.8 1.95 2.05h-3.95c.15-1.25.9-2.05 2-2.05zM7.7 17.3H5.85V6.7H9.4c2.35 0 3.7 1.2 3.7 3.15 0 1.4-.75 2.4-2.05 2.85L13.7 17.3h-2.1l-2.4-4.2H7.7v4.2zm0-5.7h1.5c1.15 0 1.8-.55 1.8-1.5s-.65-1.5-1.8-1.5H7.7v3z"/></svg>
+      <span>ResearchGate</span>
+    </a>
+  </div>
 </section>
 
-<p class="home-updated">Last updated: December 29, 2026</p>
+<p class="home-updated">Last updated: December 30, 2026</p>
 
 </div>

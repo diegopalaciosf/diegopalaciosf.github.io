@@ -19,6 +19,7 @@ redirect_from:
 ## Professional Experience
 
 - **Associate Professor**, Society and Health Research Center, Universidad Mayor, Chile (2025–Present)
+- Member of the Academic Claustro of the PhD in Public Policy, Universidad Mayor (2023-present).
 - **Assistant Professor**, Society and Health Research Center, Universidad Mayor, Chile (2021–2025)
 - **Research Assistant**, MIDE UC, Pontificia Universidad Católica de Chile (2013–2016)
 - **Research Assistant**, CEIS Maristas (2009)
